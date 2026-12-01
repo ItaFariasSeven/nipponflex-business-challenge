@@ -41,7 +41,7 @@ function initHeaderScroll() {
 
 function initWhatsAppCart() {
 
-  const TELEFONE_VENDEDORA = 'numero';
+  const TELEFONE_VENDEDORA = '5581988574557';
 
   let carrinho = JSON.parse(localStorage.getItem('nipponflex_carrinho')) || [];
 
